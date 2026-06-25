@@ -1,0 +1,7 @@
+SpeechRecognition
+pywhatkit
+pyaudio
+requests
+pyjokes
+edge-tts
+pygame
