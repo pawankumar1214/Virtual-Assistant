@@ -1,4 +1,3 @@
-# Virtual-Assistant
 # 🤖 Virtual Assistant (Python)
 
 A voice-controlled Virtual Assistant developed using Python to automate everyday tasks through speech commands. The assistant is capable of understanding voice input, performing web searches, retrieving real-time information, and executing various system tasks.
